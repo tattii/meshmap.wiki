@@ -5,7 +5,10 @@
 + generte colored GeoTiff
 + gdal2tile
 
++ タイルの生成に時間がかかる
+
 # 2. latlon grid Image Tile
+
 
 
 # 3. latlon grid Binary Tile
